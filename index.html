@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sibyl Research System — Fully Autonomous AI Research</title>
+    <meta name="description"
+        content="Sibyl is a fully autonomous scientific discovery system that drives the complete ML research pipeline from literature review to paper submission. 20+ specialized AI Agents with self-evolution capability.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ======== NAVIGATION ======== -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">S</span>
+                SIBYL
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features" data-i18n="nav.features">Core Features</a></li>
+                <li><a href="#pipeline" data-i18n="nav.pipeline">Pipeline</a></li>
+                <li><a href="#agents" data-i18n="nav.agents">Agent Teams</a></li>
+                <li><a href="#evolution" data-i18n="nav.evolution">Self-Evolution</a></li>
+                <li><a href="#quickstart" data-i18n="nav.quickstart">Quick Start</a></li>
+                <li>
+                    <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+                        <span class="lang-label">中文</span>
+                    </button>
+                </li>
+                <li><a href="https://github.com/Sibyl-Research/sibyl-research-system" class="nav-cta"
+                        target="_blank">GitHub →</a></li>
+            </ul>
+            <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle menu">[=]</button>
+        </div>
+    </nav>
+
+    <!-- ======== HERO ======== -->
+    <section class="hero" id="hero">
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-gradient-orb orb-amber"></div>
+        <div class="hero-gradient-orb orb-blue"></div>
+
+        <div class="container hero-content">
+            <div class="hero-badge reveal">
+                <span class="dot"></span>
+                <span data-i18n="hero.badge">Fully Autonomous · Self-Evolving · Claude Code Native</span>
+            </div>
+
+            <h1 class="hero-title reveal reveal-delay-1">
+                <span class="highlight" data-text="Sibyl">Sibyl</span><br>
+                <em>Research</em><br>
+                System
+            </h1>
+
+            <h2 class="hero-subtitle reveal reveal-delay-1"
+                style="font-family: var(--font-mono); color: var(--blue-neon); font-size: 1.1rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: var(--space-md); text-shadow: 0 0 10px var(--blue-glow);">
+                Autonomous AI Research System
+            </h2>
+
+            <p class="hero-desc reveal reveal-delay-2" data-i18n="hero.desc">
+                20+ specialized AI Agents debate ideas, design and execute GPU experiments, write papers, and
+                rigorously
+                self-review — all without human intervention. The system itself keeps evolving.
+            </p>
+
+            <div class="hero-actions reveal reveal-delay-3">
+                <a href="#quickstart" class="btn-primary" data-i18n="hero.cta">
+                    Quick Start →
+                </a>
+                <a href="https://github.com/Sibyl-Research/sibyl-research-system" class="btn-secondary" target="_blank">
+                    ⭐ GitHub
+                </a>
+            </div>
+
+            <div class="hero-stats reveal reveal-delay-4">
+                <div class="hero-stat">
+                    <div class="stat-value" data-count="19">0</div>
+                    <div class="stat-label" data-i18n="hero.stat1">Pipeline Stages</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="stat-value" data-count="20">0</div>
+                    <div class="stat-label" data-i18n="hero.stat2">Specialized Agents</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="stat-value" data-count="320">0</div>
+                    <div class="stat-label" data-i18n="hero.stat3">Unit Tests</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="stat-value" data-count="8">0</div>
+                    <div class="stat-label" data-i18n="hero.stat4">Evolution Dimensions</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ======== FEATURES ======== -->
+    <section class="section" id="features">
+        <div class="container">
+            <div class="section-label reveal" data-i18n="features.label">Core Features</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="features.title">
+                Built for Frontier <em>Research</em>
+            </h2>
+            <p class="section-subtitle reveal reveal-delay-2" data-i18n="features.subtitle">
+                Not a tool to assist human researchers, but a self-running research organization — fully automated from
+                literature review to paper submission.
+            </p>
+
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🔬</div>
+                    <h3 data-i18n="features.f1.title">19-Stage Pipeline</h3>
+                    <p data-i18n="features.f1.desc">End-to-end automation from arXiv literature retrieval to
+                        camera-ready papers, orchestrated by a 19-stage state machine.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon">🧠</div>
+                    <h3 data-i18n="features.f2.title">Multi-Agent Collaboration</h3>
+                    <p data-i18n="features.f2.desc">6 Agents for creative debate, 6 for result analysis, 6 for parallel
+                        writing — multi-perspective collision generates truly innovative ideas.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon">⚡</div>
+                    <h3 data-i18n="features.f3.title">GPU Parallel Scheduling</h3>
+                    <p data-i18n="features.f3.desc">Topological sorting + dynamic dispatch maximizes GPU cluster
+                        utilization. Automatic dependency management with greedy allocation.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-3">
+                    <div class="feature-icon">🔄</div>
+                    <h3 data-i18n="features.f4.title">Full-Dimension Iteration</h3>
+                    <p data-i18n="features.f4.desc">Quality gates automatically decide to continue iterating, pivot to
+                        new ideas, or terminate. Every dimension of research is auto-optimized.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-4">
+                    <div class="feature-icon">🧬</div>
+                    <h3 data-i18n="features.f5.title">Self-Evolution System</h3>
+                    <p data-i18n="features.f5.desc">Extracts experience from 8 dimensions, tracks effectiveness, and
+                        phases out bad practices — every project benefits all future projects.</p>
+                </div>
+
+                <div class="feature-card reveal reveal-delay-5">
+                    <div class="feature-icon">🤖</div>
+                    <h3 data-i18n="features.f6.title">Multi-Model Collaboration</h3>
+                    <p data-i18n="features.f6.desc">Claude Opus/Sonnet + GPT-5.4 for independent cross-review.
+                        Multi-model perspectives ensure research quality has no blind spots.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ======== PIPELINE ======== -->
+    <section class="section" id="pipeline">
+        <div class="container">
+            <div class="section-label reveal" data-i18n="pipeline.label">Pipeline Flow</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="pipeline.title">
+                <em>19</em>-Stage State Machine
+            </h2>
+            <p class="section-subtitle reveal reveal-delay-2" data-i18n="pipeline.subtitle">
+                Three core modules work in concert: research iteration produces experimental data, paper writing
+                produces academic papers, review & reflection drives system evolution.
+            </p>
+
+            <div class="pipeline-wrapper">
+                <div class="pipeline-columns">
+                    <!-- Column 1: Research Iteration -->
+                    <div class="pipeline-column reveal">
+                        <div class="pipeline-column-header" data-i18n="pipeline.col1.header">Research Iteration</div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col1.s1.title">Literature Search</h4>
+                                <p data-i18n="pipeline.col1.s1.desc">arXiv + Web dual-source research</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col1.s1.badge">Single Agent</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col1.s2.title">Idea Debate</h4>
+                                <p data-i18n="pipeline.col1.s2.desc">6-perspective brainstorming</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col1.s2.badge">6-Agent Team</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col1.s3.title">Experiment Planning</h4>
+                                <p data-i18n="pipeline.col1.s3.desc">Generate dependency-aware execution plans</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col1.s3.badge">Single Agent</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col1.s4.title">Pilot Experiment</h4>
+                                <p data-i18n="pipeline.col1.s4.desc">Small-scale feasibility validation</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col1.s4.badge">Single Agent</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col1.s5.title">Full Experiment</h4>
+                                <p data-i18n="pipeline.col1.s5.desc">GPU parallel topological scheduling</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col1.s5.badge">GPU
+                                    Scheduler</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col1.s6.title">Result Debate</h4>
+                                <p data-i18n="pipeline.col1.s6.desc">Multi-dimensional result analysis</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col1.s6.badge">6-Agent Team</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col1.s7.title">Supervisor Decision</h4>
+                                <p data-i18n="pipeline.col1.s7.desc">PIVOT or PROCEED</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col1.s7.badge">Decision
+                                    Agent</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Paper Writing -->
+                    <div class="pipeline-column reveal reveal-delay-2">
+                        <div class="pipeline-column-header" data-i18n="pipeline.col2.header">Paper Writing</div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col2.s1.title">Outline Generation</h4>
+                                <p data-i18n="pipeline.col2.s1.desc">Structured paper framework</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col2.s1.badge">Single Agent</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col2.s2.title">Section Writing</h4>
+                                <p data-i18n="pipeline.col2.s2.desc">Sequential / Parallel / Codex mode</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col2.s2.badge">Configurable</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col2.s3.title">Cross Review</h4>
+                                <p data-i18n="pipeline.col2.s3.desc">6 Agents review each section in parallel</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col2.s3.badge">6-Agent
+                                    Parallel</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col2.s4.title">Integration Edit</h4>
+                                <p data-i18n="pipeline.col2.s4.desc">Merge into a complete paper</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col2.s4.badge">Single Agent</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col2.s5.title">Final Review</h4>
+                                <p data-i18n="pipeline.col2.s5.desc">NeurIPS / ICML level review</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col2.s5.badge">Iterative
+                                    Revision</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col2.s6.title">LaTeX Compilation</h4>
+                                <p data-i18n="pipeline.col2.s6.desc">Convert to NeurIPS format → PDF</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col2.s6.badge">Auto Compile</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Review & Reflection -->
+                    <div class="pipeline-column reveal reveal-delay-4">
+                        <div class="pipeline-column-header" data-i18n="pipeline.col3.header">Review & Reflection</div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col3.s1.title">Multi-Dim Review</h4>
+                                <p data-i18n="pipeline.col3.s1.desc">Critic + Supervisor + Codex</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col3.s1.badge">Parallel
+                                    Skills</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col3.s2.title">Reflection Distillation</h4>
+                                <p data-i18n="pipeline.col3.s2.desc">8-dimension issue & experience classification</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col3.s2.badge">Single Agent</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col3.s3.title">Cloud Sync</h4>
+                                <p data-i18n="pipeline.col3.s3.desc">Sync data to cloud documents</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col3.s3.badge">Auto Sync</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step">
+                            <div class="pipeline-step-dot"></div>
+                            <div class="pipeline-step-content">
+                                <h4 data-i18n="pipeline.col3.s4.title">Quality Gate</h4>
+                                <p data-i18n="pipeline.col3.s4.desc">≥ 8.0 score AND ≥ 2 iterations</p>
+                                <span class="pipeline-step-badge" data-i18n="pipeline.col3.s4.badge">Auto
+                                    Evaluation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ======== AGENTS ======== -->
+    <section class="section" id="agents">
+        <div class="container">
+            <div class="section-label reveal" data-i18n="agents.label">Agent Teams</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="agents.title">
+                <em>20+</em> Specialized Agents
+            </h2>
+            <p class="section-subtitle reveal reveal-delay-2" data-i18n="agents.subtitle">
+                Each Agent has an independent perspective and role. Through debate and collaboration, they produce
+                insights far beyond any single model.
+            </p>
+
+            <div class="agents-wrapper">
+                <div class="agents-teams">
+                    <!-- Creative Team -->
+                    <div class="agent-team reveal">
+                        <div class="agent-team-header">
+                            <div class="agent-team-icon">💡</div>
+                            <h3 data-i18n="agents.creative.title">Creative Generation Team</h3>
+                        </div>
+                        <div class="agent-grid">
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.creative.a1.name">Innovator</div>
+                                    <div class="agent-item-role" data-i18n="agents.creative.a1.role">Cross-domain
+                                        methodology transfer</div>
+                                </div>
+                            </div>
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.creative.a2.name">Pragmatist</div>
+                                    <div class="agent-item-role" data-i18n="agents.creative.a2.role">Engineering
+                                        feasibility gatekeeper</div>
+                                </div>
+                            </div>
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.creative.a3.name">Theorist</div>
+                                    <div class="agent-item-role" data-i18n="agents.creative.a3.role">Mathematical
+                                        foundations & proofs</div>
+                                </div>
+                            </div>
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.creative.a4.name">Contrarian</div>
+                                    <div class="agent-item-role" data-i18n="agents.creative.a4.role">Challenge
+                                        assumptions, find blind spots</div>
+                                </div>
+                            </div>
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.creative.a5.name">Interdisciplinary
+                                    </div>
+                                    <div class="agent-item-role" data-i18n="agents.creative.a5.role">
+                                        Cognitive/physics/bio analogies</div>
+                                </div>
+                            </div>
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.creative.a6.name">Experimentalist
+                                    </div>
+                                    <div class="agent-item-role" data-i18n="agents.creative.a6.role">Reproducibility &
+                                        data quality</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Analysis Team -->
+                    <div class="agent-team reveal reveal-delay-2">
+                        <div class="agent-team-header">
+                            <div class="agent-team-icon">📊</div>
+                            <h3 data-i18n="agents.analysis.title">Result Analysis Team</h3>
+                        </div>
+                        <div class="agent-grid">
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.analysis.a1.name">Optimist</div>
+                                    <div class="agent-item-role" data-i18n="agents.analysis.a1.role">Uncover positive
+                                        findings</div>
+                                </div>
+                            </div>
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.analysis.a2.name">Skeptic</div>
+                                    <div class="agent-item-role" data-i18n="agents.analysis.a2.role">Statistical
+                                        significance review</div>
+                                </div>
+                            </div>
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.analysis.a3.name">Strategist</div>
+                                    <div class="agent-item-role" data-i18n="agents.analysis.a3.role">Resource allocation
+                                        & direction</div>
+                                </div>
+                            </div>
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.analysis.a4.name">Methodologist</div>
+                                    <div class="agent-item-role" data-i18n="agents.analysis.a4.role">Internal & external
+                                        validity evaluation</div>
+                                </div>
+                            </div>
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.analysis.a5.name">Benchmarker</div>
+                                    <div class="agent-item-role" data-i18n="agents.analysis.a5.role">SOTA comparison
+                                        analysis</div>
+                                </div>
+                            </div>
+                            <div class="agent-item">
+                                <div class="agent-dot"></div>
+                                <div>
+                                    <div class="agent-item-name" data-i18n="agents.analysis.a6.name">Reviser</div>
+                                    <div class="agent-item-role" data-i18n="agents.analysis.a6.role">Adjust hypotheses
+                                        based on results</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ======== EVOLUTION ======== -->
+    <section class="section" id="evolution">
+        <div class="container">
+            <div class="section-label reveal" data-i18n="evo.label">Self-Evolution</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="evo.title">
+                <em>Dual-Loop</em> Architecture
+            </h2>
+            <p class="section-subtitle reveal reveal-delay-2" data-i18n="evo.subtitle">
+                The system that runs your research is itself constantly evolving. Every project benefits all future
+                projects.
+            </p>
+
+            <div class="evolution-content">
+                <div class="evolution-diagram reveal">
+                    <div class="evo-loop inner">
+                        <div class="evo-loop-label" data-i18n="evo.inner.label">Inner Loop — Research Iteration</div>
+                        <h4 data-i18n="evo.inner.title">In-Project Auto-Optimization</h4>
+                        <p data-i18n="evo.inner.desc">Revises hypotheses based on experimental results, replans
+                            experiments, rewrites papers, and pivots to alternative ideas when needed — until quality
+                            reaches publication standards.</p>
+                    </div>
+
+                    <div class="evo-connector">⟳</div>
+
+                    <div class="evo-loop outer">
+                        <div class="evo-loop-label" data-i18n="evo.outer.label">Outer Loop — System Self-Evolution</div>
+                        <h4 data-i18n="evo.outer.title">Cross-Project Experience Learning</h4>
+                        <p data-i18n="evo.outer.desc">After each iteration, the system automatically classifies issues
+                            across 8 dimensions, tracks which improvements actually work, and auto-updates Agent
+                            prompts, scheduling strategies, and architecture patterns.</p>
+                    </div>
+                </div>
+
+                <div class="evolution-details reveal reveal-delay-2">
+                    <h3 data-i18n="evo.why.title">Why Self-Evolution<br>Actually Works?</h3>
+                    <ul class="evo-dimension-list">
+                        <li>
+                            <span class="dim-icon">📁</span>
+                            <span data-i18n="evo.why.d1"><strong>Stateless Architecture</strong> — Every prompt loads
+                                from disk in real-time. Evolution engine changes are effective immediately</span>
+                        </li>
+                        <li>
+                            <span class="dim-icon">🔀</span>
+                            <span data-i18n="evo.why.d2"><strong>Independent Subprocesses</strong> — Each Agent runs in
+                                a fresh process. Code changes take effect instantly</span>
+                        </li>
+                        <li>
+                            <span class="dim-icon">⚙️</span>
+                            <span data-i18n="evo.why.d3"><strong>Real-time Config</strong> — Config is re-parsed on
+                                every call. Parameter adjustments take effect next round</span>
+                        </li>
+                        <li>
+                            <span class="dim-icon">📝</span>
+                            <span data-i18n="evo.why.d4"><strong>Experience Overlay</strong> — Distilled experiences are
+                                written to files and auto-injected into the next Agent call</span>
+                        </li>
+                        <li>
+                            <span class="dim-icon">🛡️</span>
+                            <span data-i18n="evo.why.d5"><strong>Safety Mechanism</strong> — All modifications must pass
+                                tests and git commit, ensuring reversibility and auditability</span>
+                        </li>
+                        <li>
+                            <span class="dim-icon">📉</span>
+                            <span data-i18n="evo.why.d6"><strong>Auto Deprecation</strong> — Ineffective experiences are
+                                down-weighted 0.3x, preventing bad advice from persisting</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ======== QUICKSTART ======== -->
+    <section class="section" id="quickstart">
+        <div class="container">
+            <div class="section-label reveal" data-i18n="qs.label">Quick Start</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="qs.title">
+                Three Steps to <em>Launch</em> Research
+            </h2>
+            <p class="section-subtitle reveal reveal-delay-2" data-i18n="qs.subtitle">
+                Let Claude auto-configure everything. You only need to provide GPU server info.
+            </p>
+
+            <div class="quickstart-content">
+                <div class="code-block reveal">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="code-title">Terminal</span>
+                    </div>
+                    <div class="code-body">
+                        <span class="line comment" data-i18n="qs.code.c1"># 1. Clone repository</span>
+                        <span class="line"><span class="prompt">$ </span><span class="command">git clone</span> <span
+                                class="string">https://github.com/Sibyl-Research/sibyl-research-system.git</span></span>
+                        <span class="line"><span class="prompt">$ </span><span class="command">cd</span>
+                            sibyl-research-system</span>
+                        <span class="line"></span>
+                        <span class="line comment" data-i18n="qs.code.c2"># 2. Start Claude Code (with plugin)</span>
+                        <span class="line"><span class="prompt">$ </span><span class="command">claude</span> <span
+                                class="flag">--plugin-dir</span> ./plugin <span
+                                class="flag">--dangerously-skip-permissions</span></span>
+                        <span class="line"></span>
+                        <span class="line comment" data-i18n="qs.code.c3"># 3. One-line auto-configuration</span>
+                        <span class="line"><span class="prompt">&gt; </span><span class="string"
+                                data-i18n="qs.code.config1">"Configure Sibyl Research
+                                System,</span></span>
+                        <span class="line"><span class="string" data-i18n="qs.code.config2"> read docs/setup-guide.md
+                                then auto-configure everything."</span></span>
+                        <span class="line"></span>
+                        <span class="line comment" data-i18n="qs.code.c4"># 4. Start research!</span>
+                        <span class="line"><span class="prompt">&gt; </span><span
+                                class="command">/sibyl-research:init</span> <span class="comment"
+                                data-i18n="qs.code.c5"># Create research project</span></span>
+                        <span class="line"><span class="prompt">&gt; </span><span
+                                class="command">/sibyl-research:start</span> <span class="string">my-project</span>
+                            <span class="comment" data-i18n="qs.code.c6"># Start autonomous research</span></span>
+                    </div>
+                </div>
+
+                <div class="quickstart-steps reveal reveal-delay-2">
+                    <div class="qs-step">
+                        <div class="qs-step-num">1</div>
+                        <div class="qs-step-content">
+                            <h4 data-i18n="qs.step1.title">Clone & Launch</h4>
+                            <p data-i18n="qs.step1.desc">Clone the repo, load Sibyl plugin commands with
+                                <code>--plugin-dir</code>, enter the Claude Code environment.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="qs-step">
+                        <div class="qs-step-num">2</div>
+                        <div class="qs-step-content">
+                            <h4 data-i18n="qs.step2.title">Auto Configuration</h4>
+                            <p data-i18n="qs.step2.desc">Claude auto-detects environment, installs dependencies,
+                                configures MCP servers, only asks for GPU server info when needed.</p>
+                        </div>
+                    </div>
+
+                    <div class="qs-step">
+                        <div class="qs-step-num">3</div>
+                        <div class="qs-step-content">
+                            <h4 data-i18n="qs.step3.title">Launch Research</h4>
+                            <p data-i18n="qs.step3.desc">After initialization, the system autonomously runs the 19-stage
+                                Pipeline, from literature review to paper submission, fully automated.</p>
+                        </div>
+                    </div>
+
+                    <div class="qs-step">
+                        <div class="qs-step-num">⚠</div>
+                        <div class="qs-step-content">
+                            <h4 data-i18n="qs.step4.title">Requirements</h4>
+                            <p data-i18n="qs.step4.desc">Python 3.12+, Node.js 18+, Claude Code CLI, SSH-accessible GPU
+                                server.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ======== COMPARISON ======== -->
+    <section class="section" id="comparison">
+        <div class="container">
+            <div class="section-label reveal" data-i18n="cmp.label">Comparison</div>
+            <h2 class="section-title reveal reveal-delay-1" data-i18n="cmp.title">
+                Beyond the <em>State of the Art</em>
+            </h2>
+            <p class="section-subtitle reveal reveal-delay-2" data-i18n="cmp.subtitle">
+                Key differences from other AI research systems at a glance.
+            </p>
+
+            <div class="comparison-table-wrapper reveal reveal-delay-3">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th data-i18n="cmp.th.feature">Feature</th>
+                            <th class="highlight-col">Sibyl Research System</th>
+                            <th>AI Scientist</th>
+                            <th>AutoResearch</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-i18n="cmp.r1.feature">Architecture</td>
+                            <td class="highlight-col" data-i18n="cmp.r1.sibyl">Claude Code Native (Skills, Teams, MCP)
+                            </td>
+                            <td data-i18n="cmp.r1.ais">API Wrapper</td>
+                            <td data-i18n="cmp.r1.ar">Single File Script</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="cmp.r2.feature">Agent Count</td>
+                            <td class="highlight-col" data-i18n="cmp.r2.sibyl">20+ Specialized Agents</td>
+                            <td data-i18n="cmp.r2.ais">Single LLM</td>
+                            <td data-i18n="cmp.r2.ar">Single Agent</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="cmp.r3.feature">Idea Generation</td>
+                            <td class="highlight-col" data-i18n="cmp.r3.sibyl">6-Agent Multi-Perspective Debate</td>
+                            <td data-i18n="cmp.r3.ais">LLM Brainstorming</td>
+                            <td data-i18n="cmp.r3.ar">None</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="cmp.r4.feature">Experiment Execution</td>
+                            <td class="highlight-col" data-i18n="cmp.r4.sibyl">GPU Parallel + Topological Scheduling
+                            </td>
+                            <td data-i18n="cmp.r4.ais">Template Execution</td>
+                            <td data-i18n="cmp.r4.ar">Single GPU Loop</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="cmp.r5.feature">Paper Writing</td>
+                            <td class="highlight-col" data-i18n="cmp.r5.sibyl">Multi-Agent Write + Review + Revise</td>
+                            <td data-i18n="cmp.r5.ais">LLM Generation</td>
+                            <td data-i18n="cmp.r5.ar">None</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="cmp.r6.feature">Self-Evolution</td>
+                            <td class="highlight-col" data-i18n="cmp.r6.sibyl">Cross-Project Experience Learning</td>
+                            <td data-i18n="cmp.r6.ais">None</td>
+                            <td data-i18n="cmp.r6.ar">None</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="cmp.r7.feature">Quality Control</td>
+                            <td class="highlight-col" data-i18n="cmp.r7.sibyl">Multi-Round Review + Quality Gates</td>
+                            <td data-i18n="cmp.r7.ais">Auto Review</td>
+                            <td data-i18n="cmp.r7.ar">Metric-Based</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="cmp.r8.feature">Human Intervention</td>
+                            <td class="highlight-col" data-i18n="cmp.r8.sibyl">Fully Autonomous</td>
+                            <td data-i18n="cmp.r8.ais">Minimal</td>
+                            <td data-i18n="cmp.r8.ar">Minimal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== FOOTER ======== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">S</span>
+                        SIBYL
+                    </a>
+                    <p data-i18n="footer.brand">Fully autonomous AI research system with self-evolution capability.
+                        End-to-end automation from literature review to paper submission.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-i18n="footer.docs">Documentation</h4>
+                    <ul>
+                        <li><a href="https://github.com/Sibyl-Research/sibyl-research-system/blob/main/docs/getting-started.md"
+                                data-i18n="footer.docs.start">Getting Started</a>
+                        </li>
+                        <li><a href="https://github.com/Sibyl-Research/sibyl-research-system/blob/main/docs/configuration.md"
+                                data-i18n="footer.docs.config">Configuration</a>
+                        </li>
+                        <li><a href="https://github.com/Sibyl-Research/sibyl-research-system/blob/main/docs/architecture.md"
+                                data-i18n="footer.docs.arch">Architecture</a>
+                        </li>
+                        <li><a href="https://github.com/Sibyl-Research/sibyl-research-system/blob/main/docs/plugin-commands.md"
+                                data-i18n="footer.docs.plugin">Plugin Commands</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-i18n="footer.integrations">Integrations</h4>
+                    <ul>
+                        <li><a
+                                href="https://github.com/Sibyl-Research/sibyl-research-system/blob/main/docs/mcp-servers.md">MCP
+                                Servers</a></li>
+                        <li><a
+                                href="https://github.com/Sibyl-Research/sibyl-research-system/blob/main/docs/ssh-gpu-setup.md">SSH
+                                & GPU</a></li>
+                        <li><a
+                                href="https://github.com/Sibyl-Research/sibyl-research-system/blob/main/docs/codex-integration.md">Codex
+                                Integration</a></li>
+                        <li><a href="https://github.com/Sibyl-Research/sibyl-research-system/blob/main/docs/feishu-lark-setup.md"
+                                data-i18n="footer.int.feishu">Lark Sync</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-i18n="footer.community">Community</h4>
+                    <ul>
+                        <li><a href="https://github.com/Sibyl-Research/sibyl-research-system">GitHub</a></li>
+                        <li><a href="https://github.com/Sibyl-Research/sibyl-research-system/issues">Issues</a></li>
+                        <li><a href="https://github.com/Sibyl-Research/sibyl-research-system/blob/main/LICENSE">MIT
+                                License</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Sibyl Research System. Open-source under MIT License.</span>
+                <span data-i18n="footer.tagline">Built for autonomous scientific discovery.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="i18n.js"></script>
+</body>
+
+</html>
