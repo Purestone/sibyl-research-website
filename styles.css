@@ -381,6 +381,9 @@ a:hover {
 }
 
 .nav-cta {
+    display: inline-flex !important;
+    align-items: center !important;
+    white-space: nowrap !important;
     border: 1px solid var(--amber) !important;
     color: var(--amber) !important;
     padding: 0.4rem 1rem !important;
